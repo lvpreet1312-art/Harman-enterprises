@@ -81,7 +81,7 @@ dist
 
 # Gatsby files
 .cache/
-public
+# public - needed for Vercel static deployment
 
 # Storybook build outputs
 .out

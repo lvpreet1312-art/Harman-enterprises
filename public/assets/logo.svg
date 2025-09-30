@@ -1,0 +1,7 @@
+<svg width="200" height="60" viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="60" rx="8" fill="#1e40af"/>
+  <text x="100" y="25" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="14" font-weight="bold">HARMAN</text>
+  <text x="100" y="42" text-anchor="middle" fill="#93c5fd" font-family="Arial, sans-serif" font-size="10">ENTERPRISES</text>
+  <circle cx="25" cy="30" r="8" fill="#fbbf24"/>
+  <circle cx="175" cy="30" r="8" fill="#fbbf24"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#059669"/>
+  <text x="200" y="140" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="24" font-weight="bold">Paperwork Assistance</text>
+  <text x="200" y="170" text-anchor="middle" fill="#a7f3d0" font-family="Arial, sans-serif" font-size="16">Forms & Documentation</text>
+  <rect x="160" y="90" width="80" height="100" rx="4" fill="rgba(255,255,255,0.9)"/>
+  <rect x="170" y="100" width="60" height="3" fill="#059669"/>
+  <rect x="170" y="110" width="60" height="3" fill="#059669"/>
+  <rect x="170" y="120" width="40" height="3" fill="#059669"/>
+  <rect x="170" y="130" width="50" height="3" fill="#059669"/>
+</svg>

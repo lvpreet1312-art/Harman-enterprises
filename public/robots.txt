@@ -1,0 +1,22 @@
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://harmanenterprises.com/sitemap.xml
+
+# Disallow sensitive areas
+Disallow: /api/
+Disallow: /.env
+Disallow: /server.js
+Disallow: /package.json
+
+# Allow important pages
+Allow: /index.html
+Allow: /services.html
+Allow: /contact.html
+Allow: /privacy-policy.html
+Allow: /terms-conditions.html
+Allow: /assets/
+
+# Crawl delay (optional)
+Crawl-delay: 1
