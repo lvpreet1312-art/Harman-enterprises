@@ -28,6 +28,31 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  // Close mobile menu on scroll
+  window.addEventListener('scroll', () => {
+    if (mobileMenu?.classList.contains('open')) {
+      mobileMenu.classList.remove('open');
+      body.classList.remove('no-scroll');
+      if (navToggle) {
+        navToggle.setAttribute('aria-expanded', 'false');
+      }
+    }
+  });
+
+  // Close mobile menu when clicking on navigation links
+  const mobileNavLinks = document.querySelectorAll('.mobile-nav a');
+  mobileNavLinks.forEach(link => {
+    link.addEventListener('click', () => {
+      if (mobileMenu?.classList.contains('open')) {
+        mobileMenu.classList.remove('open');
+        body.classList.remove('no-scroll');
+        if (navToggle) {
+          navToggle.setAttribute('aria-expanded', 'false');
+        }
+      }
+    });
+  });
+
   const serviceDetails = {
     moneygram: {
       title: 'MoneyGram Transfers',
